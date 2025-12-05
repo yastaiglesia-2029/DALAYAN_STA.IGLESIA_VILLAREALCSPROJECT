@@ -1,0 +1,752 @@
+/* Navigation Bar */
+	nav {
+		position: fixed; 
+		top: 0;
+		left: 0;
+		width: 100%;
+		padding: 20px 40px;
+		box-sizing: border-box;
+		background: rgba(90, 75, 65, 0.8);
+		z-index: 100;   
+}
+
+    nav .links {
+        display: inline-block;
+		padding: 10px 20px;
+    }
+
+    nav .links a {
+        margin-right: 30px;
+        text-decoration: none;
+        color: white;
+        font-size: 18px;
+		text-shadow: 1px 1px 2px black, 0 0 5px gold;
+    }
+
+    nav .search-box {
+        float: right;
+        background: rgba(255,255,255,0.25);
+        padding: 10px 20px;
+        border-radius: 30px;
+    }
+
+    nav .search-box input {
+        border: none;
+        background: transparent;
+        outline: none;
+        color: #fff;
+    }
+
+/* INDEX.HTML */
+    body, html {
+        margin: 0;
+        padding: 0;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        color: #fff;
+    }
+
+    .index-hero {
+        width: 100%;
+        height: 100vh;
+        background: url("coverBG.png") center/cover no-repeat;
+        padding-left: 60px;
+        padding-top: 200px;
+        box-sizing: border-box;
+    }
+
+    .index-subtitle {
+        font-size: 24px;
+        margin-bottom: 10px;
+		text-shadow: 1px 1px 2px black, 0 0 5px gold;
+    }
+
+    .index-title {
+        font-size: 100px;
+        font-weight: 900;
+        line-height: 0.9;
+        max-width: 700px;
+		text-shadow: 1px 1px 2px black, 0 0 5px gold;
+    }
+	
+    .index-button {
+        margin-top: 25px;
+        background: rgba(140, 120, 100, 0.9);
+        padding: 6px 14px;
+        border-radius: 12px;
+        color: white;
+        font-size: 18px;
+        text-decoration: none;
+        display: inline-block;
+        width: auto;
+		text-shadow: 1px 1px 2px black, 0 0 5px gold;
+    }
+
+/* PAGE2.HTML */
+ body, html {
+        margin: 0;
+        padding: 0;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        color: #fff;
+        background-color: #3b312c;
+        scroll-behavior: smooth; /* smooth scroll to overview */
+    }
+
+    /* TOP SECTION */
+    .page2-top-section {
+        position: relative;
+        width: 100%;
+        min-height: 100vh;
+        background: url("BG.png") center/cover no-repeat;
+        padding-left: 60px;
+        padding-top: 140px;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .page2-top-section .left {
+        width: 45%;
+    }
+
+    .left h1 {
+        font-family: 'League Spartan', sans-serif;
+        font-size: 55px;
+        font-weight: 800;
+        line-height: 1.1;
+        margin-bottom: 20px;
+        margin-top: 20px;
+        text-shadow: 1px 1px 2px black, 0 0 5px gold;
+    }
+
+    .left p {
+        font-family: 'Poppins', sans-serif;
+        font-weight: 400;
+        line-height: 1.6;
+        font-size: 16px;
+        text-shadow: 1px 1px 2px black, 0 0 5px gold;
+        margin-bottom: 10px;
+    }
+
+    .page2-button {
+        margin-top: 10px;
+        display: inline-block;
+        padding: 10px 25px;
+        background: rgba(193,154,107,0.9);
+        color: #fff;
+        border-radius: 20px;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 16px;
+    }
+
+    /* RIGHT IMAGE BOX */
+    .page2-image-box {
+        width: 400px;
+        height: 440px;
+        background: #111;
+        border-radius: 15px;
+        overflow: hidden;
+        position: relative;
+        margin-right: 100px;
+    }
+
+    .page2-image-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* OVERVIEW SECTION */
+    .overview {
+        position: relative; /* for dots */
+        background-color: #3b312c;
+        color: white;
+        padding: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .overview .text-section {
+        max-width: 45%;
+    }
+
+    .overview .text-section h1 {
+        font-family: 'League Spartan', sans-serif;
+        font-size: 60px;
+        font-weight: 800;
+        margin-bottom: 20px;
+    }
+
+    .overview .text-section p {
+        font-family: 'Poppins', sans-serif;
+        line-height: 1.6;
+        font-size: 16px;
+        opacity: 0.9;
+    }
+
+    .overview .page2-image-box {
+        width: 340px;
+        height: 440px;
+        margin-right: 130px;
+		margin-top: 80px;
+    }
+
+    /* DECORATIVE DOTS */
+    .overview-dot {
+        position: absolute;
+        border-radius: 50%;
+        background: white;
+        z-index: 1;
+    }
+    .big { width: 40px; height: 40px; }
+    .small { width: 20px; height: 20px; background: #C19A6B; }
+    
+	/* Overview section dots */
+    .overview .d1 { left: 1180px; top: 130px; }
+    .overview .d2 { left: 1150px; top: 115px; }
+    .overview .d3 { left: 790px; bottom: 90px; }
+	.overview .d4 { left: 770px; bottom: 40px; }
+	
+	/* ENVIRONMENTAL IMPACTS SECTION */
+    .impacts {
+        position: relative; /* for dots */
+        background-color: #3b312c;
+        color: white;
+        padding: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .impacts .text-section {
+        max-width: 45%;
+    }
+
+    .impacts .text-section h1 {
+        font-family: 'League Spartan', sans-serif;
+        font-size: 60px;
+        font-weight: 800;
+        margin-bottom: 20px;
+    }
+
+    .impacts .text-section p {
+        font-family: 'Poppins', sans-serif;
+        line-height: 1.6;
+        font-size: 16px;
+        opacity: 0.9;
+    }
+
+    .impacts .page2-image-box {
+        width: 340px;
+        height: 440px;
+        margin-right: 130px;
+		margin-top: 80px;
+    }
+
+    /* DECORATIVE DOTS */
+    .impacts-dot {
+        position: absolute;
+        border-radius: 50%;
+        background: white;
+        z-index: 1;
+    }
+    .big { width: 40px; height: 40px; }
+    .small { width: 20px; height: 20px; background: #C19A6B; }
+    
+	/* impacts section dots */
+    .impacts .d1 { left: 1180px; top: 130px; }
+    .impacts .d2 { left: 1150px; top: 115px; }
+    .impacts .d3 { left: 790px; bottom: 90px; }
+	.impacts .d4 { left: 770px; bottom: 40px; }
+	
+	/* EFFECTS ON COMMUNITIES SECTION */
+    .effects {
+        position: relative; /* for dots */
+        background-color: #3b312c;
+        color: white;
+        padding: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .effects .text-section {
+        max-width: 45%;
+    }
+
+    .effects .text-section h1 {
+        font-family: 'League Spartan', sans-serif;
+        font-size: 60px;
+        font-weight: 800;
+        margin-bottom: 20px;
+    }
+
+    .effects .text-section p {
+        font-family: 'Poppins', sans-serif;
+        line-height: 1.6;
+        font-size: 16px;
+        opacity: 0.9;
+    }
+
+    .effects .page2-image-box {
+        width: 340px;
+        height: 440px;
+        margin-right: 130px;
+		margin-top: 80px;
+    }
+
+    /* DECORATIVE DOTS */
+    .effects-dot {
+        position: absolute;
+        border-radius: 50%;
+        background: white;
+        z-index: 1;
+    }
+    .big { width: 40px; height: 40px; }
+    .small { width: 20px; height: 20px; background: #C19A6B; }
+    
+	/* effects section dots */
+	.effects .d1 { left: 1180px; top: 130px; }
+    .effects .d2 { left: 1150px; top: 115px; }
+    .effects .d3 { left: 790px; bottom: 90px; }
+	.effects .d4 { left: 770px; bottom: 40px; }
+	
+	/* CAUSE & EFFECTS SECTION */
+	.cause-effects {
+		background-color: #3b312c;
+		color: white;
+		padding: 60px;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin-top: 50px;
+		
+	}
+
+	.cause-effects-container {
+		max-width: 90%;
+		overflow-x: auto;
+	}
+
+	.cause-effects h1 {
+		font-family: 'League Spartan', sans-serif;
+		font-size: 40px;
+		font-weight: 800;
+		margin-bottom: 20px;
+		text-align: center;
+	}
+
+	.cause-effects-table {
+		width: 100%;
+		border-collapse: collapse;
+		margin: 20px 0;
+	}
+
+	.cause-effects-table th, .cause-effects-table td {
+		padding: 15px;
+		text-align: left;
+		border-bottom: 1px solid #fff;
+	}
+
+	.cause-effects-table th {
+		background-color: #2f2a28;
+		font-weight: bold;
+	}
+
+	.cause-effects-table tr:nth-child(even) {
+		background-color: #4a4139;
+	}
+
+	.cause-effects-table tr:hover {
+		background-color: #5c4b40;
+	}
+
+
+/* PAGE3.HTML */
+    body, html {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        color: white;
+        background-color: #3b312c;
+    }
+
+    /* MAIN SECTION FROM IMAGE */
+    .page3content-wrapper {
+		position: relative;
+        width: 100%;
+        min-height: 100vh;
+        background: url("BG.png") center/cover no-repeat;
+        padding-left: 60px;
+        padding-top: 140px;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    /* LEFT TEXT PANEL */
+    .page3text-box {
+        width: 45%;
+    }
+
+    .page3text-box h1 {
+        font-family: 'League Spartan', sans-serif;
+        font-size: 60px;
+        font-weight: 800;
+        line-height: 1.1;
+        margin-bottom: 15px;
+        text-shadow: 1px 1px 2px black, 0 0 5px gold;
+    }
+
+    .page3text-box ul {
+        font-size: 16px;
+        line-height: 1.7;
+        text-shadow: 1px 1px 2px black, 0 0 4px gold;
+    }
+
+    /* RIGHT IMAGE CARD */
+    .page3img-container {
+        width: 400px;
+        height: 440px;
+        background: #111;
+        border-radius: 15px;
+        overflow: hidden;
+        position: relative;
+        margin-right: 100px;
+    }
+
+    .page3img-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+	
+/* PAGE4.HTML */
+	    body, html {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        background-color: #3b312c;
+        color: white;
+    }
+	
+    /* MAIN BACKGROUND SECTION */
+    .page4content-wrapper {
+        width: 100%;
+        min-height: 100vh;
+        background: url("BG.png") center/cover no-repeat;
+        padding-top: 140px;
+        display: flex;
+        gap: 40px;
+        padding-left: 80px;
+        position: relative;
+        box-sizing: border-box;
+    }
+
+    /* LEFT LARGE IMAGE */
+    .page4img-box {
+        width: 350px;
+        height: 500px;
+        border-radius: 25px;
+        overflow: hidden;
+        position: relative;
+        box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+		margin-left: 50px;
+		margin-bottom: 100x;
+    }
+
+    .page4img-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* RIGHT TEXT AREA */
+    .solutions-right {
+        max-width: 600px;
+        padding-top: 15px;
+		margin-left: 150px;
+    }
+
+    .solutions-right h3 {
+        margin: 0;
+        opacity: 0.9;
+        font-weight: 300;
+    }
+
+    .solutions-right h1 {
+        font-family: 'League Spartan', sans-serif;
+        font-size: 55px;
+        margin: 5px 0 25px 0;
+        text-shadow: 1px 1px 2px black, 0 0 5px gold;
+    }
+
+    /* SOLUTION CARDS */
+	.page4-card-row {
+		display: flex;
+		gap: 25px;
+		margin-top: 20px;
+	}
+
+	.page4-card {
+		background: rgba(215, 200, 186, 0.95);
+		color: white;
+		padding: 20px;
+		border-radius: 20px;
+		width: 290px;
+		height: 300px;
+	}
+	.page4-card1 {
+		background: #342c26;
+		text-shadow: 1px 1px 2px black, 0 0 5px white;
+	}
+
+	.page4-card2 {
+		background: #b8a89b;
+		color: black;
+		text-shadow: 1px 1px 2px black, 0 0 5px white;
+	}
+
+	.page4-card h3 {
+		margin-top: 0;
+		border-bottom: 2px solid white;
+		padding-bottom: 8px;
+		padding-left: 5px;
+		padding-right: 5px;
+		font-weight: 500;
+	}
+
+    .page4-dot {
+        position: absolute;
+        border-radius: 50%;
+        background: #d8c5b5;
+        z-index: 1;
+    }
+
+    .page4-dot.small {
+        width: 18px;
+        height: 18px;
+        background: white;
+    }
+
+    .page4-dot.big {
+        width: 35px;
+        height: 35px;
+    }
+
+    /* POSITIONING DOTS */
+    .d1 { top: 120px; left: 500px; }
+    .d2 { top: 110px; left: 480px; }
+    .d3 { bottom: 30px; left: 90px; }
+    .d4 { bottom: 50px; left: 60px; }
+	
+	.button {
+    margin-top: 15px;
+    background: rgba(140, 120, 100, 0.9);
+    padding: 6px 20px;
+    border-radius: 15px;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    display: block;           
+    width: fit-content;   
+    text-shadow: 1px 1px 2px black, 0 0 5px gold;
+    margin-right: 300px;
+	}
+	
+	
+/* PAGE5.HTML */
+body, html {
+		margin: 0;
+		padding: 0;
+		font-family: "Poppins", sans-serif;
+		color: white;
+		background-color: #3b312c;
+	}
+
+	.page5main-content {
+		width: 100%;
+		min-height: 200vh; /* to fit both sections */
+		background: url("BG.png") center/cover no-repeat fixed;
+		padding-left: 60px;
+		padding-top: 140px;
+		box-sizing: border-box;
+	}
+
+	section.page5content-wrapper {
+		display: flex;
+		justify-content: space-between;
+		align-items: flex-start;
+		margin-bottom: 100px; /* spacing between sections */
+	}
+
+	/* LEFT TEXT */
+	.page5text-box {
+		width: 45%;
+	}
+
+	.page5text-box h1 {
+		font-family: 'League Spartan', sans-serif;
+		font-size: 60px;
+		font-weight: 800;
+		line-height: 1.1;
+		margin-bottom: 15px;
+		text-shadow: 1px 1px 2px black, 0 0 5px gold;
+	}
+
+	.page5text-box p {
+		font-size: 16px;
+		margin-bottom: 20px;
+		text-shadow: 1px 1px 2px black, 0 0 4px black;
+	}
+
+	.page5text-box ul {
+		font-size: 16px;
+		line-height: 1.7;
+		text-shadow: 1px 1px 2px black, 0 0 4px black;
+	}
+
+	/* RIGHT IMAGE */
+	.page5img-container {
+		width: 500px;
+		height: 300px;
+		background: #111;
+		border-radius: 15px;
+		overflow: hidden;
+		position: relative;
+		margin-right: 130px;
+		margin-top: 80px;
+	}
+
+	.page5img-container img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+
+	.page5community-images {
+		width: 500px;
+		margin-right: 130px;
+		margin-top: 80px;
+		display: flex;
+		flex-direction: column;
+		gap: 25px;
+	}
+
+	.page5image-card {
+		width: 100%;
+		height: 230px;
+		border-radius: 15px;
+		overflow: hidden;
+		background: #111;
+	}
+
+	.page5image-card img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+
+
+/* PAGE6.HTML */
+  body, html {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    background-color: #3b312c;
+  }
+
+  /* MAIN BACKGROUND */
+  .page6main-content {
+    width: 100%;
+    min-height: 100vh;
+    background: url("BG.png") center/cover no-repeat fixed;
+    padding-left: 60px;
+    padding-top: 140px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .page6-title {
+    font-family: 'League Spartan', sans-serif;
+    font-size: 70px;
+    font-weight: 800;
+    margin-bottom: -5px;
+    text-shadow: 1px 1px 2px black, 0 0 5px gold;
+  }
+
+  .page6vision-box {
+    background: rgba(0,0,0,0.45);
+    padding: 30px 40px;
+    border-radius: 20px;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 20px;
+    line-height: 1.6;
+  }
+
+  .page6arrow-link {
+    display: inline-block;
+    margin-top: 40px;
+    cursor: pointer;
+  }
+
+  .page6arrow-link img {
+    width: 200px;
+    opacity: 0.8;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+
+  .page6arrow-link img:hover {
+    opacity: 1;
+    transform: translateY(5px);
+  }
+  
+  
+/* PAGE7.HTML */
+    body, html {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    background-color: #3b312c;
+  }
+  
+  /* MAIN BACKGROUND */
+  .page7main-content {
+    width: 100%;
+    min-height: 100vh;
+    background: url("BG.png") center/cover no-repeat fixed;
+    padding-left: 60px;
+    padding-top: 140px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .page7-title {
+    font-family: 'League Spartan', sans-serif;
+    font-size: 70px;
+    font-weight: 800;
+    margin-bottom: -5px;
+    text-shadow: 1px 1px 2px black, 0 0 5px gold;
+	line-eight: 1.1;
+  }
+
+  .page7vision-box {
+    background: rgba(0,0,0,0.45);
+    padding: 30px 40px;
+    border-radius: 20px;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 20px;
+    line-height: 1.6;
+  }
+
+ 
